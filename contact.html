@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>INGENEX - Contacto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="js/tailwind-config.js"></script>
+    <style>
+        body { background-color: #0B0C10; color: #FFFFFF; }
+        .border-hairline { border-color: #2D323D; }
+        .bg-surface { background-color: #14161C; }
+        .material-symbols-outlined { font-family: 'Material Symbols Outlined'; }
+        input:-webkit-autofill, input:-webkit-autofill:hover, input:-webkit-autofill:focus, textarea:-webkit-autofill, textarea:-webkit-autofill:hover, textarea:-webkit-autofill:focus {
+            -webkit-text-fill-color: #FFFFFF;
+            -webkit-box-shadow: 0 0 0px 1000px transparent inset;
+            transition: background-color 5000s ease-in-out 0s;
+        }
+        .hardware-btn:active { filter: invert(1); }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased min-h-screen flex flex-col">
+
+<!-- TopNavBar -->
+<nav class="bg-[#0B0C10] dark:bg-[#0B0C10] w-full top-0 border-b border-[#2D323D] flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 sticky z-50">
+    <a href="index.html" class="font-headline-md text-text-primary tracking-widest uppercase hover:text-text-technical transition-colors">INGENEX</a>
+    <div class="hidden md:flex gap-gutter items-center">
+        <a href="studio.html" class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">STUDIO</a>
+        <a href="projects.html" class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">PORTFOLIO</a>
+        <a href="journal.html" class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">JOURNAL</a>
+        <a href="contact.html" class="text-text-technical font-label-technical text-label-technical font-bold border-b-2 border-text-technical pb-1 scale-95 transition-transform duration-150">CONTACT</a>
+    </div>
+    <a href="contact.html" class="hidden md:inline-flex bg-text-technical text-[#0B0C10] font-label-technical text-label-technical px-6 py-2 uppercase hover:invert transition-all duration-150">INITIATE_PROJECT</a>
+    <button id="mobile-menu-btn" class="md:hidden text-text-primary"><span class="material-symbols-outlined">menu</span></button>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-[#0B0C10] border-b border-[#2D323D] flex flex-col p-4 gap-4 sticky top-20 z-40">
+    <a href="index.html" class="text-text-primary font-label-technical uppercase">HOME</a>
+    <a href="studio.html" class="text-text-primary font-label-technical uppercase">STUDIO</a>
+    <a href="projects.html" class="text-text-primary font-label-technical uppercase">PORTFOLIO</a>
+    <a href="journal.html" class="text-text-primary font-label-technical uppercase">JOURNAL</a>
+    <a href="contact.html" class="text-text-primary font-label-technical uppercase">CONTACT</a>
+</div>
+
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-margin-tablet md:py-margin-desktop">
+    <!-- Header Section -->
+    <section class="mb-margin-desktop border-b border-[#2D323D] pb-margin-tablet">
+        <h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-text-primary mb-4">Inicie su Proyecto</h1>
+        <p class="font-body-lg text-body-lg text-text-secondary max-w-2xl">
+            Nuestra infraestructura está diseñada para escalar con precisión. Proporcione los parámetros iniciales de su requerimiento técnico y nuestro equipo de arquitectura de sistemas evaluará la viabilidad de integración.
+        </p>
+    </section>
+
+    <!-- 12-Column Technical Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+        <!-- Left Column: Inquiry Form -->
+        <div class="md:col-span-8">
+            <div class="border border-[#2D323D] bg-[#0B0C10] p-margin-mobile md:p-margin-tablet relative group hover:border-[#4A5568] transition-colors duration-300">
+                <div class="absolute top-0 right-0 p-unit border-b border-l border-[#2D323D] bg-[#0B0C10]">
+                    <span class="font-data-mono text-data-mono text-text-secondary">FRM_INQ_01</span>
+                </div>
+                <form action="#" class="space-y-8 mt-4" method="POST">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                        <div class="relative group">
+                            <label class="font-data-mono text-data-mono text-text-secondary block mb-2" for="nombre">IDENTIFICACIÓN [NOMBRE]</label>
+                            <input class="w-full bg-transparent border-0 border-b border-[#2D323D] text-text-primary font-body-md pb-2 px-2 focus:ring-0 focus:border-text-technical focus:border-l-2 focus:-ml-[2px] transition-all placeholder:font-data-mono placeholder:text-text-secondary/50" id="nombre" name="nombre" placeholder="Ingrese nombre completo" required="" type="text"/>
+                        </div>
+                        <div class="relative group">
+                            <label class="font-data-mono text-data-mono text-text-secondary block mb-2" for="empresa">ENTIDAD [EMPRESA]</label>
+                            <input class="w-full bg-transparent border-0 border-b border-[#2D323D] text-text-primary font-body-md pb-2 px-2 focus:ring-0 focus:border-text-technical focus:border-l-2 focus:-ml-[2px] transition-all placeholder:font-data-mono placeholder:text-text-secondary/50" id="empresa" name="empresa" placeholder="Razón social o corporación" required="" type="text"/>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                        <div class="relative group">
+                            <label class="font-data-mono text-data-mono text-text-secondary block mb-2" for="email">CONTACTO [EMAIL]</label>
+                            <input class="w-full bg-transparent border-0 border-b border-[#2D323D] text-text-primary font-body-md pb-2 px-2 focus:ring-0 focus:border-text-technical focus:border-l-2 focus:-ml-[2px] transition-all placeholder:font-data-mono placeholder:text-text-secondary/50" id="email" name="email" placeholder="correo@dominio.com" required="" type="email"/>
+                        </div>
+                        <div class="relative group">
+                            <label class="font-data-mono text-data-mono text-text-secondary block mb-2" for="telefono">COMUNICACIÓN [TELÉFONO]</label>
+                            <input class="w-full bg-transparent border-0 border-b border-[#2D323D] text-text-primary font-body-md pb-2 px-2 focus:ring-0 focus:border-text-technical focus:border-l-2 focus:-ml-[2px] transition-all placeholder:font-data-mono placeholder:text-text-secondary/50" id="telefono" name="telefono" placeholder="+34 000 000 000" type="tel"/>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <label class="font-data-mono text-data-mono text-text-secondary block mb-2" for="mensaje">ESPECIFICACIONES [MENSAJE]</label>
+                        <textarea class="w-full bg-transparent border-0 border-b border-[#2D323D] text-text-primary font-body-md pb-2 px-2 focus:ring-0 focus:border-text-technical focus:border-l-2 focus:-ml-[2px] transition-all resize-none placeholder:font-data-mono placeholder:text-text-secondary/50" id="mensaje" name="mensaje" placeholder="Describa la topología de su proyecto o requerimientos de infraestructura..." required="" rows="4"></textarea>
+                    </div>
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-end pt-4 gap-6 md:gap-0">
+                        <div class="flex items-center gap-2">
+                            <div class="w-2 h-2 bg-text-technical animate-pulse"></div>
+                            <span class="font-data-mono text-data-mono text-text-secondary">SYS_READY_FOR_TRANSMISSION</span>
+                        </div>
+                        <button class="w-full md:w-auto bg-text-technical text-black font-label-technical text-label-technical px-8 py-3 uppercase hover:invert transition-all duration-75 hardware-btn flex justify-center items-center gap-2" type="submit">
+                            TRANSMITIR DATOS
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Right Column: Location & Contact Info -->
+        <div class="md:col-span-4 flex flex-col gap-gutter mt-8 md:mt-0">
+            <div class="border border-[#2D323D] bg-[#0B0C10] relative flex flex-col h-64">
+                <div class="absolute top-0 left-0 p-unit border-b border-r border-[#2D323D] bg-[#0B0C10] z-10">
+                    <span class="font-data-mono text-data-mono text-text-secondary">LOC_EU_MAD</span>
+                </div>
+                <div class="w-full h-full relative overflow-hidden bg-[#14161C]">
+                    <img alt="Mapa de Madrid" class="w-full h-full object-cover opacity-40 mix-blend-luminosity grayscale contrast-150" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVGLIr84C1dy5FTu87pYYxZIwDay4Ej5Zsh31sNr_qjF9aYyrITgCqCsxWi4HQBxTpFWBEEmkp7N9v7EkSSG6_NPIILE-oQBUd_B23v1S3-2RYcqyDNZdH1BCo5rFZKm3rfR1zt2cAvw9VB6EUxxSjInFLYiUplOXr0cHKIepX4d6A8SospjqUyUqxU6Xv0zye2MLjkBlZU2Lr6d32UJ-GE8Bf9iTQcdpxw0XHwZdyExniTFKDTFIhJHHVf86c3QXLKyXnCElzCkw"/>
+                    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAgMGgyNHYyNEgwem0xIDF2MjJoMjJWMXptMiAyaDE4djE4SDNWM3oiIGZpbGw9IiMzMzMiIGZpbGwtb3BhY2l0eT0iLjIiLz48L3N2Zz4=')] pointer-events-none"></div>
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-text-technical text-3xl font-light">my_location</span>
+                    </div>
+                </div>
+            </div>
+            <div class="border border-[#2D323D] bg-[#0B0C10] p-margin-mobile md:p-margin-tablet relative flex-grow">
+                <div class="absolute top-0 right-0 p-unit border-b border-l border-[#2D323D] bg-[#0B0C10]">
+                    <span class="font-data-mono text-data-mono text-text-secondary">DIR_COMMS</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-text-primary mb-6 mt-4">Oficina Técnica</h3>
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-text-secondary mt-1">location_on</span>
+                        <div>
+                            <span class="font-label-technical text-label-technical text-text-primary block uppercase tracking-widest mb-1">Centro de Operaciones</span>
+                            <span class="font-data-mono text-data-mono text-text-secondary block">Torre INGENEX, Paseo de la Castellana</span>
+                            <span class="font-data-mono text-data-mono text-text-secondary block">28046 Madrid, España</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-text-secondary mt-1">call</span>
+                        <div>
+                            <span class="font-label-technical text-label-technical text-text-primary block uppercase tracking-widest mb-1">Línea Directa (EU)</span>
+                            <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-colors block" href="tel:+34910000000">+34 910 000 000</a>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-text-secondary mt-1">mail</span>
+                        <div>
+                            <span class="font-label-technical text-label-technical text-text-primary block uppercase tracking-widest mb-1">Transmisión Cifrada</span>
+                            <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-colors block" href="mailto:systems@ingenex.eu">systems@ingenex.eu</a>
+                            <span class="font-data-mono text-data-mono text-[#4A5568] block mt-1">PGP KEY: 0x8A7F...2B91</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#0B0C10] dark:bg-[#0B0C10] full-width bottom border-t border-[#2D323D] flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-margin-tablet mt-auto">
+    <div class="font-headline-md text-text-primary tracking-widest uppercase mb-4 md:mb-0">INGENEX</div>
+    <div class="flex gap-4 md:gap-gutter flex-wrap justify-center mb-4 md:mb-0">
+        <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all" href="#">ISO_CERTIFICATIONS</a>
+        <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all" href="#">PRIVACY_PROTOCOL</a>
+        <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all" href="#">ETHICS_DATA</a>
+    </div>
+    <div class="font-body-md text-body-md text-text-secondary text-center md:text-right">
+        © 2024 INGENEX STRUCTURAL SYSTEMS. ALL RIGHTS RESERVED.
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

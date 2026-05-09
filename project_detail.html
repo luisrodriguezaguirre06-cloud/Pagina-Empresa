@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>INGENEX - Detalles del Proyecto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="js/tailwind-config.js"></script>
+    <style>
+        body { background-color: #0B0C10; color: #FFFFFF; }
+        .border-hairline { border-color: #2D323D; }
+        .bg-surface { background-color: #14161C; }
+        .material-symbols-outlined { font-family: 'Material Symbols Outlined'; }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased min-h-screen flex flex-col">
+
+<!-- TopNavBar -->
+<nav class="bg-[#0B0C10] dark:bg-[#0B0C10] w-full top-0 border-b border-[#2D323D] flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 sticky z-50">
+    <a href="index.html" class="font-headline-md text-text-primary tracking-widest uppercase hover:text-text-technical transition-colors">INGENEX</a>
+    <div class="hidden md:flex gap-gutter items-center">
+        <a href="studio.html" class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">STUDIO</a>
+        <a href="projects.html" class="text-text-technical font-label-technical text-label-technical font-bold border-b-2 border-text-technical pb-1 scale-95 transition-transform duration-150">PORTFOLIO</a>
+        <a href="journal.html" class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">JOURNAL</a>
+        <a href="contact.html" class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">CONTACT</a>
+    </div>
+    <a href="contact.html" class="hidden md:inline-flex bg-text-technical text-[#0B0C10] font-label-technical text-label-technical px-6 py-2 uppercase hover:invert transition-all duration-150">INITIATE_PROJECT</a>
+    <button id="mobile-menu-btn" class="md:hidden text-text-primary"><span class="material-symbols-outlined">menu</span></button>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-[#0B0C10] border-b border-[#2D323D] flex flex-col p-4 gap-4 sticky top-20 z-40">
+    <a href="index.html" class="text-text-primary font-label-technical uppercase">HOME</a>
+    <a href="studio.html" class="text-text-primary font-label-technical uppercase">STUDIO</a>
+    <a href="projects.html" class="text-text-primary font-label-technical uppercase">PORTFOLIO</a>
+    <a href="journal.html" class="text-text-primary font-label-technical uppercase">JOURNAL</a>
+    <a href="contact.html" class="text-text-primary font-label-technical uppercase">CONTACT</a>
+</div>
+
+<!-- Main Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-margin-tablet md:py-margin-desktop">
+    <!-- Back to projects -->
+    <a href="projects.html" class="inline-flex items-center gap-2 text-text-secondary hover:text-text-technical transition-colors mb-8">
+        <span class="material-symbols-outlined text-sm">arrow_back</span>
+        <span class="font-data-mono text-data-mono uppercase">Volver al archivo</span>
+    </a>
+
+    <!-- Header Section -->
+    <header class="mb-12 border-b border-[#2D323D] pb-12 flex flex-col md:flex-row justify-between items-start gap-8">
+        <div class="max-w-2xl">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="w-1 h-1 bg-text-technical block"></span>
+                <span class="font-data-mono text-data-mono text-text-technical uppercase tracking-widest">PRJ_TZ-01</span>
+            </div>
+            <h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-text-primary mb-6">Torre Zenith</h1>
+            <p class="font-body-lg text-body-lg text-text-secondary">
+                Estructura hiper-tensa de 80 pisos con exoesqueleto de acero al carbono, diseñada para soportar cargas sísmicas extremas manteniendo una estética brutalista.
+            </p>
+        </div>
+        
+        <!-- Technical Data Block -->
+        <div class="w-full md:w-auto border border-hairline bg-surface p-6 min-w-[250px]">
+            <h3 class="font-label-technical text-label-technical text-text-primary uppercase mb-4 border-b border-[#2D323D] pb-2">Datos de Ingeniería</h3>
+            <ul class="space-y-4">
+                <li class="flex justify-between items-center gap-8">
+                    <span class="font-data-mono text-data-mono text-text-secondary">ALTURA_TOTAL</span>
+                    <span class="font-data-mono text-data-mono text-text-primary">342m</span>
+                </li>
+                <li class="flex justify-between items-center gap-8">
+                    <span class="font-data-mono text-data-mono text-text-secondary">TONELADAS_ACERO</span>
+                    <span class="font-data-mono text-data-mono text-text-primary">12.4KT</span>
+                </li>
+                <li class="flex justify-between items-center gap-8">
+                    <span class="font-data-mono text-data-mono text-text-secondary">AÑO_COMPLECIÓN</span>
+                    <span class="font-data-mono text-data-mono text-text-primary">2026</span>
+                </li>
+                <li class="flex justify-between items-center gap-8">
+                    <span class="font-data-mono text-data-mono text-text-secondary">ESTADO</span>
+                    <span class="font-data-mono text-data-mono text-text-technical flex items-center gap-2">
+                        <span class="w-2 h-2 bg-text-technical animate-pulse"></span> ONLINE
+                    </span>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Image -->
+    <div class="w-full h-[60vh] md:h-[80vh] mb-16 relative border border-[#2D323D]">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiiaGDWTMmmdEBFhOdOrzOW648zu0GkPx_8WHzTOWiEAxBYhbqGwJtoOYi-WAjbt5khawhgVObu6YiVu_LCZFYziO1sftFc18L-edsx4vNH4B5EgQi_9_kfDiMa6lPig_YaT1UFE4ZllwpUyZ1qzw5wxVNbix8HvNb2sMLoNISw96qOvChPm2HZTuX3LIqG3egIoaWTqNvMMX4p2tAmk4QPGDu1U9dLAN5_gwG_Z3oFFtzqgr3aWPdLDMTeQTOFZ2_rT12YbZ7idE" alt="Torre Zenith Hero" class="w-full h-full object-cover grayscale contrast-125" />
+        <div class="absolute inset-0 bg-[#0B0C10] opacity-40"></div>
+        <div class="absolute bottom-4 left-4 font-data-mono text-data-mono text-text-primary bg-[#0B0C10]/80 px-2 py-1 border border-[#2D323D]">IMG_01 // ELEVACIÓN NORTE</div>
+    </div>
+
+    <!-- Content Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-16">
+        <div class="md:col-span-4">
+            <h2 class="font-headline-md text-headline-md text-text-primary uppercase mb-4 sticky top-28">Desafío Estructural</h2>
+        </div>
+        <div class="md:col-span-8 text-text-secondary space-y-6">
+            <p>
+                El diseño de la Torre Zenith presentó un desafío sin precedentes en la mitigación de vibraciones inducidas por viento. Debido a su esbeltez extrema (ratio 1:12), los sistemas convencionales de núcleo de hormigón resultaban ineficientes.
+            </p>
+            <p>
+                Nuestra solución implementa un exoesqueleto de acero de ultra-alta resistencia (UHSS) que actúa no solo como elemento portante primario, sino como una mega-celosía que transfiere las cargas laterales directamente a la cimentación perimetral, liberando el espacio interior y maximizando la rigidez torsional.
+            </p>
+            <div class="border border-[#2D323D] bg-surface p-6 mt-8">
+                <span class="font-data-mono text-data-mono text-text-technical mb-2 block">LOG_ENTRY_FEA</span>
+                <p class="font-data-mono text-text-primary leading-relaxed">
+                    > Simulación modal completada... OK<br>
+                    > Desplazamiento máximo en cúspide (viento 200km/h): 450mm<br>
+                    > Factor de amortiguamiento crítico: 2.5%<br>
+                    > Integridad estructural verificada.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-16">
+        <div class="h-[400px] border border-[#2D323D] relative">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5P-CBsS62bvQV2SNfFh94miihTglHURS9TKHSbxkXjwndbjuuWt-NYQsuubAG9KYDbSdel6WBwcNsihSWIiI5yLNietX1eIRGVWoNJ5M3gK702UOkJPe-q-KHE5uzNeMaHdX-ZhIwQ9dgU0Na4F9qjB84iadzvbEaOWOtjZ6s3oJf7bZ6uyP5jf_9B9Fkzayf5oooCadFXRal4eUWgwOZYB40PlwwtsNdaubq5TeLvv1ss_VxtYQ9RaYZe7ql9jVJYm4k3CMtrko" alt="Detalle Nudo Estructural" class="w-full h-full object-cover grayscale" />
+            <div class="absolute bottom-4 left-4 font-data-mono text-data-mono text-text-primary bg-[#0B0C10]/80 px-2 py-1 border border-[#2D323D]">IMG_02 // NUDO ESTRUCTURAL PERIMETRAL</div>
+        </div>
+        <div class="h-[400px] border border-[#2D323D] relative">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQG5YgGRTsDO5ruc1cioOG9hPxXkfJ3hoHncUrwcNA4d9w_nRMjYOGKPNemwta8Q83m8HzqV5ziat0whAxuwMY00h5FQWppyQKpDx6WgQplX05x9WG8lS7WE5q24hrzNsjndJPTxcouUXK259JQTKDMKDa7c6_cmjzwHevdBXZDz7sZluuXUEOYddeaC2wBoXQIxiqqevcEhtRyydiZyS1VxswtqKls1dqC0IGOJ9oRsWrJNAjE3tcBGyfVlsgPmiaj3whDd30aB4" alt="Proceso de ensamblaje" class="w-full h-full object-cover grayscale" />
+            <div class="absolute bottom-4 left-4 font-data-mono text-data-mono text-text-primary bg-[#0B0C10]/80 px-2 py-1 border border-[#2D323D]">IMG_03 // FASE DE ENSAMBLAJE T-4</div>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#0B0C10] dark:bg-[#0B0C10] full-width bottom border-t border-[#2D323D] flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-margin-tablet mt-auto">
+    <div class="font-headline-md text-text-primary tracking-widest uppercase mb-4 md:mb-0">INGENEX</div>
+    <div class="flex gap-4 md:gap-gutter flex-wrap justify-center mb-4 md:mb-0">
+        <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all" href="#">ISO_CERTIFICATIONS</a>
+        <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all" href="#">PRIVACY_PROTOCOL</a>
+        <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all" href="#">ETHICS_DATA</a>
+    </div>
+    <div class="font-body-md text-body-md text-text-secondary text-center md:text-right">
+        © 2024 INGENEX STRUCTURAL SYSTEMS. ALL RIGHTS RESERVED.
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

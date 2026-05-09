@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>INGENEX - El Nexo de la Ingeniería Avanzada</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="js/tailwind-config.js"></script>
+    <style>
+        body {
+            background-color: #0B0C10;
+            color: #FFFFFF;
+        }
+
+        .border-hairline {
+            border-color: #2D323D;
+        }
+
+        .bg-surface {
+            background-color: #14161C;
+        }
+
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+        }
+
+        .project-card:hover .project-image {
+            filter: grayscale(0%) sepia(0%) hue-rotate(0deg);
+            mix-blend-mode: normal;
+        }
+
+        .project-image {
+            filter: grayscale(100%);
+            transition: filter 0.3s ease;
+        }
+
+        .project-card:hover .hover-overlay {
+            opacity: 0.2;
+        }
+    </style>
+</head>
+
+<body class="font-body-md text-body-md antialiased min-h-screen flex flex-col">
+
+    <!-- TopNavBar -->
+    <nav
+        class="bg-[#0B0C10] dark:bg-[#0B0C10] w-full top-0 border-b border-[#2D323D] flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 sticky z-50">
+        <a href="index.html"
+            class="font-headline-md text-text-primary tracking-widest uppercase hover:text-text-technical transition-colors">INGENEX</a>
+        <div class="hidden md:flex gap-gutter items-center">
+            <a href="studio.html"
+                class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">STUDIO</a>
+            <a href="projects.html"
+                class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">PORTFOLIO</a>
+            <a href="journal.html"
+                class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">JOURNAL</a>
+            <a href="contact.html"
+                class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">CONTACT</a>
+        </div>
+        <a href="contact.html"
+            class="hidden md:inline-flex bg-text-technical text-[#0B0C10] font-label-technical text-label-technical px-6 py-2 uppercase hover:invert transition-all duration-150">INITIATE_PROJECT</a>
+        <button id="mobile-menu-btn" class="md:hidden text-text-primary"><span
+                class="material-symbols-outlined">menu</span></button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+        class="hidden md:hidden bg-[#0B0C10] border-b border-[#2D323D] flex flex-col p-4 gap-4 sticky top-20 z-40">
+        <a href="index.html" class="text-text-primary font-label-technical uppercase">HOME</a>
+        <a href="studio.html" class="text-text-primary font-label-technical uppercase">STUDIO</a>
+        <a href="projects.html" class="text-text-primary font-label-technical uppercase">PORTFOLIO</a>
+        <a href="journal.html" class="text-text-primary font-label-technical uppercase">JOURNAL</a>
+        <a href="contact.html" class="text-text-primary font-label-technical uppercase">CONTACT</a>
+    </div>
+
+    <!-- Main Canvas -->
+    <main class="flex-grow">
+        <!-- Hero Section (Scroll-driven video) -->
+        <section id="hero-section" class="relative w-full h-[150vh] border-b border-hairline bg-[#0B0C10]">
+            <div class="sticky top-20 w-full h-[calc(100vh-80px)] overflow-hidden">
+                <video id="hero-video" class="absolute inset-0 w-full h-full object-cover" muted playsinline>
+                    <source src="assets/Building_construction_sequence_s…_202605090005.mp4" type="video/mp4">
+                </video>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B0C10] via-transparent to-[#0B0C10]/40"></div>
+            </div>
+        </section>
+
+        <!-- Manifesto Block -->
+        <section
+            class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-24 flex flex-col items-center text-center border-b border-hairline">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="w-2 h-2 bg-text-technical block"></span>
+                <span
+                    class="font-label-technical text-label-technical text-text-technical uppercase tracking-widest">INGENEX:
+                    El Nexo de la Ingeniería Avanzada</span>
+                <span class="w-2 h-2 bg-text-technical block"></span>
+            </div>
+            <h1
+                class="font-display-lg text-headline-lg-mobile md:text-display-lg text-text-primary uppercase leading-tight mb-8">
+                Precisión Estructural
+            </h1>
+            <p class="font-body-lg text-body-lg text-text-secondary max-w-2xl mx-auto mb-12">
+                Sistemas estructurales de alto rendimiento y metodologías de cálculo avanzado para infraestructuras de
+                próxima generación. Transformando blueprints en realidades sólidas a través de un riguroso estándar
+                europeo.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="border border-hairline bg-surface/50 p-4 min-w-[140px]">
+                    <div class="font-data-mono text-data-mono text-text-technical mb-1">SYS.METRIC_01</div>
+                    <div class="font-headline-md text-headline-md text-text-primary">20+</div>
+                    <div class="font-label-technical text-label-technical text-text-secondary">YEARS_EXP</div>
+                </div>
+                <div class="border border-hairline bg-surface/50 p-4 min-w-[140px]">
+                    <div class="font-data-mono text-data-mono text-text-technical mb-1">SYS.METRIC_02</div>
+                    <div class="font-headline-md text-headline-md text-text-primary">150+</div>
+                    <div class="font-label-technical text-label-technical text-text-secondary">PROJ_EXECUTED</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-24">
+            <div class="flex justify-between items-end mb-12 border-b border-hairline pb-4">
+                <h2 class="font-headline-lg text-headline-md md:text-headline-lg text-text-primary uppercase">Core
+                    Systems</h2>
+                <span class="font-data-mono text-data-mono text-text-secondary">SEC_02 // SERVICES</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                <!-- Card 1 -->
+                <div
+                    class="border border-hairline bg-surface p-8 relative group hover:border-text-technical transition-colors duration-300">
+                    <div
+                        class="absolute top-0 right-0 p-2 font-data-mono text-data-mono text-text-secondary border-b border-l border-hairline bg-[#0B0C10]">
+                        SRV.01</div>
+                    <span class="material-symbols-outlined text-4xl text-text-technical mb-6 block"
+                        style="font-variation-settings: 'FILL' 0;">architecture</span>
+                    <h3 class="font-headline-md text-headline-md text-text-primary mb-4 text-xl uppercase">Cálculo
+                        Estructural</h3>
+                    <p class="font-body-md text-body-md text-text-secondary mb-8">
+                        Análisis matricial y modelado de elementos finitos para garantizar la integridad y eficiencia de
+                        sistemas portantes complejos.
+                    </p>
+                    <div class="w-full h-1 bg-[#2D323D] group-hover:bg-text-technical transition-colors"></div>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="border border-hairline bg-surface p-8 relative group hover:border-text-technical transition-colors duration-300">
+                    <div
+                        class="absolute top-0 right-0 p-2 font-data-mono text-data-mono text-text-secondary border-b border-l border-hairline bg-[#0B0C10]">
+                        SRV.02</div>
+                    <span class="material-symbols-outlined text-4xl text-text-technical mb-6 block"
+                        style="font-variation-settings: 'FILL' 0;">construction</span>
+                    <h3 class="font-headline-md text-headline-md text-text-primary mb-4 text-xl uppercase">Dirección de
+                        Obra</h3>
+                    <p class="font-body-md text-body-md text-text-secondary mb-8">
+                        Supervisión técnica rigurosa y control de calidad en la ejecución de infraestructuras,
+                        asegurando la fidelidad al blueprint.
+                    </p>
+                    <div class="w-full h-1 bg-[#2D323D] group-hover:bg-text-technical transition-colors"></div>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="border border-hairline bg-surface p-8 relative group hover:border-text-technical transition-colors duration-300">
+                    <div
+                        class="absolute top-0 right-0 p-2 font-data-mono text-data-mono text-text-secondary border-b border-l border-hairline bg-[#0B0C10]">
+                        SRV.03</div>
+                    <span class="material-symbols-outlined text-4xl text-text-technical mb-6 block"
+                        style="font-variation-settings: 'FILL' 0;">engineering</span>
+                    <h3 class="font-headline-md text-headline-md text-text-primary mb-4 text-xl uppercase">Consultoría
+                        Técnica</h3>
+                    <p class="font-body-md text-body-md text-text-secondary mb-8">
+                        Auditorías estructurales, optimización de materiales y resolución de patologías en edificaciones
+                        existentes.
+                    </p>
+                    <div class="w-full h-1 bg-[#2D323D] group-hover:bg-text-technical transition-colors"></div>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <a href="studio.html"
+                    class="inline-block border border-hairline px-8 py-3 text-text-primary font-label-technical hover:border-text-technical hover:text-text-technical transition-colors uppercase">EXPLORE_STUDIO</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+        class="bg-[#0B0C10] dark:bg-[#0B0C10] full-width bottom border-t border-[#2D323D] flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-margin-tablet mt-auto">
+        <div class="font-headline-md text-text-primary tracking-widest uppercase mb-4 md:mb-0">INGENEX</div>
+        <div class="flex gap-4 md:gap-gutter flex-wrap justify-center mb-4 md:mb-0">
+            <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all"
+                href="#">ISO_CERTIFICATIONS</a>
+            <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all"
+                href="#">PRIVACY_PROTOCOL</a>
+            <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all"
+                href="#">ETHICS_DATA</a>
+        </div>
+        <div class="font-body-md text-body-md text-text-secondary text-center md:text-right">
+            © 2024 INGENEX STRUCTURAL SYSTEMS. ALL RIGHTS RESERVED.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

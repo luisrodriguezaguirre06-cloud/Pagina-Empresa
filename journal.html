@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>INGENEX - Journal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="js/tailwind-config.js"></script>
+    <style>
+        body { background-color: #0B0C10; color: #FFFFFF; }
+        .border-hairline { border-color: #2D323D; }
+        .bg-surface { background-color: #14161C; }
+        .material-symbols-outlined { font-family: 'Material Symbols Outlined'; }
+        .journal-row:hover .journal-arrow {
+            transform: translateX(8px);
+            color: #00E5FF;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased min-h-screen flex flex-col">
+
+<!-- TopNavBar -->
+<nav class="bg-[#0B0C10] dark:bg-[#0B0C10] w-full top-0 border-b border-[#2D323D] flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 sticky z-50">
+    <a href="index.html" class="font-headline-md text-text-primary tracking-widest uppercase hover:text-text-technical transition-colors">INGENEX</a>
+    <div class="hidden md:flex gap-gutter items-center">
+        <a href="studio.html" class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">STUDIO</a>
+        <a href="projects.html" class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">PORTFOLIO</a>
+        <a href="journal.html" class="text-text-technical font-label-technical text-label-technical font-bold border-b-2 border-text-technical pb-1 scale-95 transition-transform duration-150">JOURNAL</a>
+        <a href="contact.html" class="text-text-secondary font-label-technical text-label-technical hover:text-text-technical transition-colors duration-200">CONTACT</a>
+    </div>
+    <a href="contact.html" class="hidden md:inline-flex bg-text-technical text-[#0B0C10] font-label-technical text-label-technical px-6 py-2 uppercase hover:invert transition-all duration-150">INITIATE_PROJECT</a>
+    <button id="mobile-menu-btn" class="md:hidden text-text-primary"><span class="material-symbols-outlined">menu</span></button>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-[#0B0C10] border-b border-[#2D323D] flex flex-col p-4 gap-4 sticky top-20 z-40">
+    <a href="index.html" class="text-text-primary font-label-technical uppercase">HOME</a>
+    <a href="studio.html" class="text-text-primary font-label-technical uppercase">STUDIO</a>
+    <a href="projects.html" class="text-text-primary font-label-technical uppercase">PORTFOLIO</a>
+    <a href="journal.html" class="text-text-primary font-label-technical uppercase">JOURNAL</a>
+    <a href="contact.html" class="text-text-primary font-label-technical uppercase">CONTACT</a>
+</div>
+
+<!-- Main Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-margin-tablet md:py-margin-desktop">
+    <!-- Header Section -->
+    <header class="mb-16 border-b border-[#2D323D] pb-8">
+        <div class="flex flex-col md:flex-row justify-between items-end gap-6">
+            <div>
+                <span class="font-data-mono text-data-mono text-text-secondary tracking-widest uppercase mb-4 block">SEC_04 // REGISTRO TÉCNICO</span>
+                <h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-text-primary">Journal & Research</h1>
+            </div>
+            <div class="font-data-mono text-data-mono text-text-secondary text-left md:text-right">
+                <p>STATUS: ONLINE</p>
+                <p>LAST_SYNC: 2026.05.08</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Journal List -->
+    <div class="flex flex-col border-t border-[#2D323D]">
+        <!-- Article 1 -->
+        <a href="#" class="journal-row flex flex-col md:flex-row justify-between items-start md:items-center py-8 border-b border-[#2D323D] group cursor-pointer">
+            <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-12 w-full md:w-auto mb-4 md:mb-0">
+                <span class="font-data-mono text-data-mono text-text-secondary w-24">2026.04.12</span>
+                <div>
+                    <h2 class="font-headline-md text-text-primary group-hover:text-text-technical transition-colors mb-2 text-xl md:text-2xl">Integración BIM en Análisis Sísmico de Alta Frecuencia</h2>
+                    <div class="flex gap-2">
+                        <span class="font-data-mono text-data-mono bg-surface px-2 border border-[#2D323D] text-text-secondary">RESEARCH</span>
+                        <span class="font-data-mono text-data-mono bg-surface px-2 border border-[#2D323D] text-text-secondary">STRUCTURAL</span>
+                    </div>
+                </div>
+            </div>
+            <span class="material-symbols-outlined journal-arrow text-text-secondary transition-all hidden md:block">arrow_forward</span>
+        </a>
+
+        <!-- Article 2 -->
+        <a href="#" class="journal-row flex flex-col md:flex-row justify-between items-start md:items-center py-8 border-b border-[#2D323D] group cursor-pointer">
+            <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-12 w-full md:w-auto mb-4 md:mb-0">
+                <span class="font-data-mono text-data-mono text-text-secondary w-24">2026.03.28</span>
+                <div>
+                    <h2 class="font-headline-md text-text-primary group-hover:text-text-technical transition-colors mb-2 text-xl md:text-2xl">Acero UHSS: Más allá de los límites de fluencia convencionales</h2>
+                    <div class="flex gap-2">
+                        <span class="font-data-mono text-data-mono bg-surface px-2 border border-[#2D323D] text-text-secondary">MATERIALS</span>
+                    </div>
+                </div>
+            </div>
+            <span class="material-symbols-outlined journal-arrow text-text-secondary transition-all hidden md:block">arrow_forward</span>
+        </a>
+
+        <!-- Article 3 -->
+        <a href="#" class="journal-row flex flex-col md:flex-row justify-between items-start md:items-center py-8 border-b border-[#2D323D] group cursor-pointer">
+            <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-12 w-full md:w-auto mb-4 md:mb-0">
+                <span class="font-data-mono text-data-mono text-text-secondary w-24">2026.02.15</span>
+                <div>
+                    <h2 class="font-headline-md text-text-primary group-hover:text-text-technical transition-colors mb-2 text-xl md:text-2xl">Torre Zenith: Caso de Estudio en Mitigación Eólica</h2>
+                    <div class="flex gap-2">
+                        <span class="font-data-mono text-data-mono bg-surface px-2 border border-[#2D323D] text-text-secondary">CASE_STUDY</span>
+                        <span class="font-data-mono text-data-mono bg-surface px-2 border border-[#2D323D] text-text-secondary">AERODYNAMICS</span>
+                    </div>
+                </div>
+            </div>
+            <span class="material-symbols-outlined journal-arrow text-text-secondary transition-all hidden md:block">arrow_forward</span>
+        </a>
+
+        <!-- Article 4 -->
+        <a href="#" class="journal-row flex flex-col md:flex-row justify-between items-start md:items-center py-8 border-b border-[#2D323D] group cursor-pointer">
+            <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-12 w-full md:w-auto mb-4 md:mb-0">
+                <span class="font-data-mono text-data-mono text-text-secondary w-24">2026.01.10</span>
+                <div>
+                    <h2 class="font-headline-md text-text-primary group-hover:text-text-technical transition-colors mb-2 text-xl md:text-2xl">INGENEX expande operaciones a Frankfurt (D-A-CH Region)</h2>
+                    <div class="flex gap-2">
+                        <span class="font-data-mono text-data-mono bg-surface px-2 border border-[#2D323D] text-text-secondary">COMPANY</span>
+                    </div>
+                </div>
+            </div>
+            <span class="material-symbols-outlined journal-arrow text-text-secondary transition-all hidden md:block">arrow_forward</span>
+        </a>
+    </div>
+
+    <!-- Pagination -->
+    <div class="mt-12 flex justify-center gap-4">
+        <button class="border border-text-technical text-text-technical px-4 py-2 font-data-mono text-data-mono">01</button>
+        <button class="border border-[#2D323D] text-text-secondary hover:border-text-technical hover:text-text-primary px-4 py-2 font-data-mono text-data-mono transition-colors">02</button>
+        <button class="border border-[#2D323D] text-text-secondary hover:border-text-technical hover:text-text-primary px-4 py-2 font-data-mono text-data-mono transition-colors">03</button>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#0B0C10] dark:bg-[#0B0C10] full-width bottom border-t border-[#2D323D] flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-margin-tablet mt-auto">
+    <div class="font-headline-md text-text-primary tracking-widest uppercase mb-4 md:mb-0">INGENEX</div>
+    <div class="flex gap-4 md:gap-gutter flex-wrap justify-center mb-4 md:mb-0">
+        <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all" href="#">ISO_CERTIFICATIONS</a>
+        <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all" href="#">PRIVACY_PROTOCOL</a>
+        <a class="font-data-mono text-data-mono text-text-secondary hover:text-text-technical transition-all" href="#">ETHICS_DATA</a>
+    </div>
+    <div class="font-body-md text-body-md text-text-secondary text-center md:text-right">
+        © 2024 INGENEX STRUCTURAL SYSTEMS. ALL RIGHTS RESERVED.
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
